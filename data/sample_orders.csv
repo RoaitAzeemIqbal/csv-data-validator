@@ -1,1 +1,12 @@
 
+order_id,customer_email,order_date,quantity,unit_price
+ORD-1001,ali.khan@example.com,2026-03-01,5,25.50
+ORD-1002,sara.ahmed@example.com,2026-03-02,2,120.00
+,usman.tariq@example.com,2026-03-03,1,45.00
+ORD-1004,invalid-email-format,2026-03-04,3,15.00
+ORD-1005,fatima.zehra@example.com,2026-15-99,4,60.00
+ORD-1006,bilal.raza@example.com,2026-03-06,-2,30.00
+ORD-1007,ayesha.malik@example.com,2026-03-07,10,abc
+ORD-1008,hamza.sheikh@example.com,2026-03-08,6,18.75
+ORD-1009,zainab.ali@example.com,2026-03-09,1,210.00
+ORD-1010,omar.farooq@example.com,2026-03-10,3,55.25
